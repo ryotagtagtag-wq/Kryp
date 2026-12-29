@@ -1,0 +1,10 @@
+{
+  "name": "kryp",
+  "version": "3.0.0",
+  "description": "Kryp-3 constructed language translator",
+  "main": "src/translate.js",
+  "type": "commonjs",
+  "scripts": {
+    "test": "node test/roundtrip.test.js"
+  }
+}
