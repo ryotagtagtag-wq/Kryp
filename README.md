@@ -1,53 +1,54 @@
-# Kryp（版 3）
+# Kryp (Version 3)
 
-人工言語「Kryp」のリポジトリです。現行版は **Kryp-3** です。
+Repository for the constructed language "Kryp". Current version is **Kryp-3**.
 
-## 概要
+- Language name: Kryp (current version 3 / Kryp-3)
+- Repository name: kryp
+- Translator display name: Kryp Translator (Version 3)
 
-Kryp は、4進数の桁列で語を表す人工言語です。先頭の記号（Nul/Zul/Vek/Tor）が語の桁数と用途を決め、桁数ごとに音節を持つ読みを持ちます。
+## Overview
 
-- 言語名：Kryp（現行版 3 / Kryp-3）
-- リポジトリ名：kryp
-- 翻訳器の表示名：Kryp 翻訳機（版 3）
+Kryp is a constructed language where words are represented as base-4 digit sequences. The leading marker (Nul/Zul/Vek/Tor) determines the word's length and usage, and each digit length has a syllable-based reading.
 
-## 読み方
+## Pronunciation
 
-| 子音（1桁目） | 母音（2桁目） | 読みの例 |
+| Consonant (1st digit) | Vowel (2nd digit) | Reading Example |
 |---|---|---|
 | Nul = k | Nul = a | ka |
 | Zul = s | Zul = i | si |
 | Vek = t | Vek = u | tu |
-| Tor = m | Tor = o | ko |
+| Tor = m | Tor = o | mo |
 
-2桁＝1音節。例：Vek Tor は「to」、Nul Nul は「ka」。
-詳しくは `docs/PRONUNCIATION.md` を参照してください。
+2 digits = 1 syllable. Example: Vek Tor is read "to", Nul Nul is read "ka", Vek Vek is read "tu".
 
-## 翻訳器の使い方
+See `docs/PRONUNCIATION.md` for details.
 
-Node.js 18+ 依存ライブラリなしで動作します。
+## Using the Translator
+
+No dependencies, works on Node.js 18+.
 
 ```bash
-# 日本語 → Kryp
+# Japanese to Kryp
 echo "これは何ですか" | node src/cli.js ja-kryp
 
-# Kryp → 日本語
+# Kryp to Japanese
 echo "Zul Vek Zul Tor ." | node src/cli.js kryp-ja
 ```
 
-CLI は標準入力から1文を読み、翻訳結果を標準出力に出力します。
+The CLI reads one sentence from standard input and writes the translation to standard output.
 
-## ディレクトリ構成
+## Directory Structure
 
 ```
-README.md        言語の概要、読み方、翻訳器の使い方（日本語）
-SPEC.md          文法と語形成の仕様（正本）
-lexicon/lexicon.json   語彙データ（約140語）
-src/translate.js       日本語⇄Kryp の翻訳ロジック
-src/cli.js             標準入力から訳す簡易CLI
-test/roundtrip.test.js  往復テスト（node:test）
-docs/PRONUNCIATION.md   読み方の表
+README.md          Language overview, pronunciation, translator usage (English)
+SPEC.md            Grammar and word formation specification (authoritative)
+lexicon/lexicon.json   Lexicon data (~140 entries)
+src/translate.js       Japanese <-> Kryp translation logic
+src/cli.js             Simple CLI reading from stdin
+test/roundtrip.test.js Round-trip tests (node:test)
+docs/PRONUNCIATION.md   Pronunciation table
 ```
 
-## ライセンス
+## License
 
-未定
+Apache License 2.0
