@@ -76,6 +76,18 @@ test('da vs desu distinction (bug #5 fixed)', () => {
   assert.notEqual(plain.jk.result, polite.jk.result);
 });
 
+test('new daily vocabulary round-trips (filled empty slots)', () => {
+  const words = [
+    '時', '朝', '昼', '夜', '週', '月', '年', '人',
+    '日', '週末', '食事', '言葉', '日本語', '英語'
+  ];
+  for (const w of words) {
+    const { kj, jk } = roundtrip(w);
+    assert.strictEqual(kj.result, w, w + ' round-trips');
+    assert.ok(!jk.warnings || jk.warnings.length === 0, w + ' has no warning');
+  }
+});
+
 test('code length by prefix', () => {
   const lex = require('../lexicon/lexicon.json');
   const byLen = {};
