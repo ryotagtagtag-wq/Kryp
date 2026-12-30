@@ -148,5 +148,19 @@
   { "code": "201300", "ja": "いる", "pos": "verb", "reading": "iru", "forms": { "dictionary": "いる", "nai": "いない", "ta": "いた", "te": "いて", "tai": "いたい" }, "notes": "irregular verb (existential)" },
   { "code": "206000", "ja": "なら", "pos": "conjunction", "reading": "nara", "forms": {}, "notes": "conditional conjunction (if)" },
   { "code": "206001", "ja": "そして", "pos": "conjunction", "reading": "soshite", "forms": {}, "notes": "conjunction (and / then)" },
-  { "code": "1114", "ja": "だ", "pos": "sentence-final", "reading": "da", "forms": {}, "notes": "plain copula (plain form of です)" }
+  { "code": "1114", "ja": "だ", "pos": "sentence-final", "reading": "da", "forms": {}, "notes": "plain copula (plain form of です)" },
+  { "code": "207000", "ja": "時", "pos": "noun", "reading": "toki", "forms": {}, "notes": "time" },
+  { "code": "207001", "ja": "朝", "pos": "noun", "reading": "asa", "forms": {}, "notes": "morning" },
+  { "code": "207002", "ja": "昼", "pos": "noun", "reading": "hiru", "forms": {}, "notes": "noon/daytime" },
+  { "code": "207003", "ja": "夜", "pos": "noun", "reading": "yoru", "forms": {}, "notes": "night" },
+  { "code": "207010", "ja": "週", "pos": "noun", "reading": "shuu", "forms": {}, "notes": "week" },
+  { "code": "207011", "ja": "月", "pos": "noun", "reading": "tsuki", "forms": {}, "notes": "month/moon" },
+  { "code": "207012", "ja": "年", "pos": "noun", "reading": "toshi", "forms": {}, "notes": "year" },
+  { "code": "207013", "ja": "人", "pos": "noun", "reading": "hito", "forms": {}, "notes": "person" },
+  { "code": "207020", "ja": "日", "pos": "noun", "reading": "hi", "forms": {}, "notes": "day/sun" },
+  { "code": "207021", "ja": "週末", "pos": "noun", "reading": "shuumatsu", "forms": {}, "notes": "weekend" },
+  { "code": "207022", "ja": "食事", "pos": "noun", "reading": "shokuji", "forms": {}, "notes": "meal" },
+  { "code": "207023", "ja": "言葉", "pos": "noun", "reading": "kotoba", "forms": {}, "notes": "word/language" },
+  { "code": "207030", "ja": "日本語", "pos": "noun", "reading": "nihongo", "forms": {}, "notes": "Japanese language" },
+  { "code": "207031", "ja": "英語", "pos": "noun", "reading": "eigo", "forms": {}, "notes": "English language" }
 ]
