@@ -147,5 +147,6 @@
   { "code": "205112", "ja": "ごちそうさま", "pos": "greeting", "reading": "gochisousama", "forms": {}, "notes": "" },
   { "code": "201300", "ja": "いる", "pos": "verb", "reading": "iru", "forms": { "dictionary": "いる", "nai": "いない", "ta": "いた", "te": "いて", "tai": "いたい" }, "notes": "irregular verb (existential)" },
   { "code": "206000", "ja": "なら", "pos": "conjunction", "reading": "nara", "forms": {}, "notes": "conditional conjunction (if)" },
-  { "code": "206001", "ja": "そして", "pos": "conjunction", "reading": "soshite", "forms": {}, "notes": "conjunction (and / then)" }
+  { "code": "206001", "ja": "そして", "pos": "conjunction", "reading": "soshite", "forms": {}, "notes": "conjunction (and / then)" },
+  { "code": "1114", "ja": "だ", "pos": "sentence-final", "reading": "da", "forms": {}, "notes": "plain copula (plain form of です)" }
 ]
