@@ -50,4 +50,4 @@ Subject → Object → Verb. Questions use sentence-final "ka". Negation and ten
 
 ## 6. Unresolved Matters
 
-- "desu" is polite form only. Distinction from "da" is not yet implemented; keep as an unresolved item in SPEC.md.
+None.
