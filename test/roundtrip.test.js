@@ -68,10 +68,12 @@ test('question is marked by か at sentence end', () => {
   assert.ok(res.result.endsWith(' 1200'), '文末のかが付く');
 });
 
-test('SPEC: da vs desu is unresolved (bug #5)', () => {
-  const res = translate('元気だ', 'ja-kryp');
-  // だ is not registered; only です exists.
-  assert.ok(Array.isArray(res.warnings));
+test('da vs desu distinction (bug #5 fixed)', () => {
+  const plain = roundtrip('元気だ');
+  const polite = roundtrip('元気です');
+  assert.strictEqual(plain.kj.result, '元気だ');
+  assert.strictEqual(polite.kj.result, '元気です');
+  assert.notEqual(plain.jk.result, polite.jk.result);
 });
 
 test('code length by prefix', () => {
